@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  background: url("img.jpg") center/cover fixed;
+}
+
+a{
+  text-decoration: none;
+}
+
+.container{
+  min-height: 100vh;
+}
+
+/* HEADER */
+header{
+  width: 100%;
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo{
+  font-size: 25px;
+}
+
+.navbar a{
+  margin-left: 25px;
+  font-size: 18px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active{
+  border-color: white;
+}
+
+/* HOME */
+.home{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 5%;
+}
+
+.home-details h1{
+  font-size: 55px;
+}
+
+.home-details h2{
+  font-size: 35px;
+}
+
+.home-details p{
+  margin: 15px 0 25px;
+}
+
+.download-social{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn{
+  padding: 10px 30px;
+  border: 2px solid white;
+  border-radius: 30px;
+  color: black;
+  background: white;
+  transition: .3s;
+}
+
+.btn:hover{
+  background: transparent;
+  color: white;
+}
+
+.social-icon a{
+  border: 2px solid white;
+  border-radius: 50%;
+  padding: 8px;
+  margin: 0 5px;
+  font-size: 20px;
+  transition: .3s;
+}
+
+.social-icon a:hover{
+  background: white;
+  color: black;
+}
+
+/* IMAGE */
+.home-img .img-box{
+  width: 26vw;
+  height: 26vw;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 40px violet;
+  overflow: hidden;
+}
+
+.home-img img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ABOUT & PROJECT */
+.about, .project{
+  padding: 80px 5%;
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.about h2, .project h2{
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.skills{
+  padding: 60px 5%;
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+}
+
+.skills h2{
+  font-size: 38px;
+  margin-bottom: 25px;
+}
+
+.skill-box{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skill-box span{
+  padding: 10px 22px;
+  border: 1px solid white;
+  border-radius: 25px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.skill-box span:hover{
+  background: white;
+  color: black;
+}
+
+@media (max-width: 768px) {
+
+  header{
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .home{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-img .img-box{
+    width: 220px;
+    height: 220px;
+  }
+
+  .download-social{
+    flex-direction: column;
+    gap: 15px;
+  }
+}
